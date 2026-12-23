@@ -1,0 +1,11 @@
+{
+  "id": "DataCenterThai",
+  "name": "ภาษาไทย (Thai translation, unofficial)",
+  "version": "0.1.2",
+  "author": "Yelleyy",
+  "description": "Unofficial Thai translation of DataCenter Tycoon. Technical terms stay in English.",
+  "min_modkit": "0.9.0",
+  "multiplayer": "any",
+  "coop": "testing",
+  "language": { "culture": "th", "file": "th.po", "font": "Itim-Regular.ttf" }
+}

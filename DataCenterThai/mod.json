@@ -1,11 +1,25 @@
 {
   "id": "DataCenterThai",
   "name": "ภาษาไทย (Thai translation, unofficial)",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "author": "Yelleyy",
   "description": "Unofficial Thai translation of DataCenter Tycoon. Technical terms stay in English.",
   "min_modkit": "0.9.0",
   "multiplayer": "any",
   "coop": "testing",
-  "language": { "culture": "th", "file": "th.po", "font": "Itim-Regular.ttf" }
+  "language": { "culture": "th", "file": "th.po", "font": "font.ttf" },
+  "settings": [
+    { "key": "font", "type": "choice", "default": "itim",
+      "label": { "en": "Thai font", "th": "ฟอนต์ภาษาไทย" },
+      "help": { "en": "Restart the game to apply.", "th": "ปิดเกมแล้วเปิดใหม่เพื่อใช้ค่านี้" },
+      "options": [
+        { "value": "itim", "label": "Itim" },
+        { "value": "ibmplex", "label": "IBM Plex Sans Thai" },
+        { "value": "sarabun", "label": "Sarabun" },
+        { "value": "prompt", "label": "Prompt" }
+      ] },
+    { "key": "text_size", "type": "number", "default": 100, "min": 90, "max": 120, "step": 5, "unit": "%",
+      "label": { "en": "Thai text size", "th": "ขนาดตัวอักษรไทย" },
+      "help": { "en": "Large sizes may overflow some boxes. Restart the game to apply.", "th": "ถ้าใหญ่มาก ข้อความบางที่อาจล้นกรอบ ปิดเกมแล้วเปิดใหม่เพื่อใช้ค่านี้" } }
+  ]
 }
